@@ -69,4 +69,4 @@ python reel_export.py --res 2k --export quantum_genesis_3d_2k.mp4
 
 ## Connect
 
-Built by **Shubham Bramhane** — follow **[@shubham.devlog](https://www.instagram.com/shubham.devlog/)** on Instagram for more Python creative coding & 3D particle reels.
+Built by **Shubham Bramhane** — follow **[@shubham.devlog](https://www.instagram.com/shubham.devlog/)** on Instagram and **[@shubham.devlog](https://www.youtube.com/@shubham.devlog)** on YouTube for more Python creative coding & 3D particle reels.
